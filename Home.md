@@ -35,3 +35,5 @@ Setup
 You should continue to work on the template code you got from the GIT repository. Open project “ChatClient” in Netbeans. You will see a runnable application that has a GUI. It is written using JavaFX which you should be familiar with. Explore the code first before you start writing anything on your own. Try to understand the meaning of the different methods. Look at the TcpClient class. You will fill in your code here.
 
 It is suggested to make a commit in the GIT after each implemented step. Whether you create a separate feature branch for every step, or it is enough to have one branch per group member - up to you.
+
+[Here is the full document with the task](https://docs.google.com/document/d/1BphHxfR2j6ksbR_N2d9yArZ-7-dICXh812O6Wd--3fw/edit#)
