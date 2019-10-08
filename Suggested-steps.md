@@ -1,4 +1,4 @@
-**Step 1: Connect to chat server**
+**Step 1: Connect to chat server**  
 The first step is to wire the GUI together with the connection handler. 
 Implement connect() method for TcpClient. It should establish a connection to a specified IP address and TCP port. It should return true on success, false otherwise.
 Remember to set up the Input and output streams that you will need later to send and receive the messages.
