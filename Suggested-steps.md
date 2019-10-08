@@ -8,7 +8,7 @@ Explore the following methods in GUIController:
 setKeyAndClickListeners()
 setupConnection()
 
-**Step 2:  Send a public message to server**
+**Step 2:  Send a public message to server**  
 Implement the following methods in TcpClient:
 - sendCommand(). It should send one command to the server (msg, login, etc) - a command word followed by optional arguments.
 - sendPublicMessage() - sends a public chat message to the server. It should reuse the sendCommand() method.
@@ -28,7 +28,7 @@ addMsgToGui()
 TCPClient:
 isConnectionActive()
 
-**Step 3: Login**
+**Step 3: Login**  
 In this step you implement the login procedure, see chat protocol described above to find out what messages you have to send and receive.
 You will need to implement the following methods in TcpClient class:
 - tryLogin() - it will send a login command to the server (no response handled here)
@@ -44,7 +44,7 @@ In addition to writing new code, explore how things happen:
 - What happens in the GUIController class?
 Test it. Use the reference Chat client to see if your login appears in the active user list.
 
-**Step 4: Handling connection**
+**Step 4: Handling connection**  
 Opening and closing connections takes time. It is important to update the GUI so that it does not allow to perform commands while an operation is in progress. Otherwise we can flood the network with  useless traffic and get to undesired system states.
 
 Implement the following methods in TcpClient class:
@@ -90,7 +90,7 @@ setupConnection()
 startUserPolling()
 onUserList()
 
-**Step 6: Send a private message**
+**Step 6: Send a private message**  
 Once you see the list of users, you can also send a private message. 
 Implement the following methods in TcpClientClass:
 - sendPrivateMessage() - send a message for one particular user.
@@ -106,7 +106,7 @@ submitMessage()
 addMsgToGui()
 onUserList()
 
-**Step 7: Receive incoming messages**
+**Step 7: Receive incoming messages**  
 In this step you will show messages that arrive from other users through the server. 
 Implement the following in TcpClient class:
 Update parseIncomingCommands() method to support:
@@ -128,7 +128,7 @@ onMessageReceived()
 onMessageError()
 addMsgToGui()
 
-**Step 8: Find out supported server commands**
+**Step 8: Find out supported server commands**  
 In this step you will check the commands supported by the server, present that list to the user. Implement the following in TcpClient:
 - askSupportedCommands() - it should send “help” command to the server.
 - Update parseIncomingCommands() to include the “supported” command - response from the server, listing all the supported commands
